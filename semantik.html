@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Library - Tugas Praktikum</title>
+    <style>
+        /* 
+           CSS Sederhana Internal
+           Tidak menggunakan framework seperti Bootstrap.
+           Hanya gaya dasar untuk keterbacaan.
+        */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        
+        /*Layout Container*/
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            background: #fff;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: #35424a;
+            color: #ffffff;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #e8491d 3px solid;
+            text-align: center;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e8491d;
+        }
+
+        /* Main Content Layout */
+        main {
+            padding: 20px 0;
+            display: flex; /* Menggunakan Flexbox sederhana */
+            gap: 20px;
+        }
+
+        /* Bagian Kiri (Article & Section) */
+        .content-area {
+            flex: 3;
+        }
+
+        /* Bagian Kanan (Aside) */
+        .sidebar {
+            flex: 1;
+            background: #e4e4e4;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        /* Article Cards */
+        article {
+            border-bottom: 1px solid #ccc;
+            padding: 15px 0;
+            margin-bottom: 15px;
+        }
+        article:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #35424a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER: Bagian kepala website, biasanya berisi judul dan logo -->
+    <header>
+        <h1>Digital Library</h1>
+        <p>Portal Pembelajaran Teknologi dan Pemrograman</p>
+    </header>
+
+    <!-- 2. NAV: Bagian navigasi menu -->
+    <nav>
+        <a href="#">Home</a> | 
+        <a href="#book-list">Book List</a> | 
+        <a href="#categories">Categories</a> | 
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <!-- 3. MAIN: Konten utama halaman -->
+        <main id="book-list">
+            
+            <!-- Bagian Utama (Kiri): Daftar Buku -->
+            <div class="content-area">
+                
+                <!-- Section untuk Book List -->
+                <section>
+                    <h2>Daftar Buku Teknologi</h2>
+                    <p>Koleksi buku terbaru untuk programmer:</p>
+
+                    <!-- Article 1: Buku Pertama -->
+                    <article>
+                        <h3>HTML & CSS Dasar</h3>
+                        <p><strong>Penulis:</strong> John Doe</p>
+                        <p>Buku ini membahas struktur dasar pembuatan halaman web menggunakan HTML5 dan styling CSS3. Sangat cocok untuk pemula yang ingin belajar Web Development.</p>
+                        <small><em>Kategori: Web Development</em></small>
+                    </article>
+
+                    <!-- Article 2: Buku Kedua -->
+                    <article>
+                        <h3>JavaScript Fundamental</h3>
+                        <p><strong>Penulis:</strong> Jane Smith</p>
+                        <p>Mempelajari logika pemrograman, variabel, fungsi, dan DOM manipulation menggunakan JavaScript современный.</p>
+                        <small><em>Kategori: Programming</em></small>
+                    </article>
+
+                    <!-- Article 3: Buku Ketiga -->
+                    <article>
+                        <h3>Database Introduction</h3>
+                        <p><strong>Penulis:</strong> Michael Brown</p>
+                        <p>Pengenalan konsep basis data relasional (RDBMS), query SQL dasar, dan normalization database.</p>
+                        <small><em>Kategori: Database</em></small>
+                    </article>
+
+                    <!-- Article 4: Buku Keempat -->
+                    <article>
+                        <h3>Python for Beginner</h3>
+                        <p><strong>Penulis:</strong> Sarah Wilson</p>
+                        <p>Memulai perjalanan belajar Python dengan sintaks yang mudah dipahami serta pengenalan struktur data.</p>
+                        <small><em>Kategori: Programming</em></small>
+                    </article>
+
+                </section>
+
+                <!-- Section untuk Categories -->
+                <section id="categories">
+                    <h2>Kategori Buku</h2>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Programming</li>
+                        <li>Database</li>
+                        <li>UI/UX Design</li>
+                    </ul>
+                </section>
+
+            </div>
+
+            <!-- Aside (Sidebar Kanan): Konten tambahan/rekomendasi -->
+            <aside class="sidebar">
+                <h3>Informasi Tambahan</h3>
+                
+                <div>
+                    <h4>Buku Populer</h4>
+                    <p>1. Clean Code<br>2. The Pragmatic Programmer</p>
+                </div>
+
+                <div>
+                    <h4>Tips Membaca</h4>
+                    <p>Luangkan waktu 30 menit setiap hari untuk membaca agar materi mudah masuk.</p>
+                </div>
+
+                <div>
+                    <h4>Quote Pendidikan</h4>
+                    <blockquote>
+                        "Belajar adalah senjata utama untuk masa depan."
+                    </blockquote>
+                </div>
+            </aside>
+
+        </main>
+    </div>
+
+    <!-- 4. FOOTER: Bagian kaki halaman, info copyright -->
+    <footer id="contact">
+        <p>Dibuat oleh: <strong>MUHAMMAD RAFLI ROMADON</strong></p>
+        <p>Copyright &copy; 2026 Digital Library</p>
+        <p>Hubungi: email@muhammadrafli04102005@gmail.com</p>
+    </footer>
+
+</body>
+</html>
